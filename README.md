@@ -4,11 +4,11 @@ A full-stack web application built with Next.js, Node.js, Express, and MySQL tha
 
 ## Features
 
-- 🔐 **Secure Authentication**: JWT-based user authentication with bcrypt password hashing
-- 📝 **CRUD Operations**: Create, Read, Update, and Delete personal life goals
-- 🔒 **User-Specific Data**: Each user can only access and manage their own data
-- 🎨 **Modern UI**: Built with Next.js and Tailwind CSS for a responsive design
-- ⚡ **Fast & Efficient**: MySQL database for reliable data storage
+-  **Secure Authentication**: JWT-based user authentication with bcrypt password hashing
+-  **CRUD Operations**: Create, Read, Update, and Delete personal life goals
+-  **User-Specific Data**: Each user can only access and manage their own data
+-  **Modern UI**: Built with Next.js and Tailwind CSS for a responsive design
+-  **Fast & Efficient**: MySQL database for reliable data storage
 
 ## Tech Stack
 
@@ -34,7 +34,7 @@ A full-stack web application built with Next.js, Node.js, Express, and MySQL tha
 
 ---
 
-## 📦 Quick Setup (Recommended)
+## Quick Setup (Recommended)
 
 ### Step 1: Install Dependencies
 
@@ -58,7 +58,7 @@ cd ..
 
 ---
 
-## 🗄️ Database Setup with XAMPP
+## Database Setup with XAMPP
 
 ### Option 1: Using phpMyAdmin (Easiest)
 
@@ -98,7 +98,7 @@ exit
 
 ---
 
-## ⚙️ Backend Configuration
+## Backend Configuration
 
 1. **Open `backend/.env` file**
 
@@ -129,11 +129,11 @@ exit
    npm run dev
    ```
 
-   ✅ **Backend running on:** http://localhost:4000
+    **Backend running on:** http://localhost:4000
 
 ---
 
-## 🎨 Frontend Configuration
+## Frontend Configuration
 
 1. **The `.env.local` file is already configured**
    ```env
@@ -153,11 +153,11 @@ exit
    npm run dev
    ```
 
-   ✅ **Frontend running on:** http://localhost:3000
+    **Frontend running on:** http://localhost:3000
 
 ---
 
-## 🚀 Running the Application
+## Running the Application
 
 ### Method 1: Using Batch Files (Easiest)
 
@@ -186,7 +186,7 @@ http://localhost:3000
 
 ---
 
-## ✅ Testing the Application
+## Testing the Application
 
 1. **Register a New Account**
    - Click "Get Started" or "Sign Up"
@@ -205,9 +205,9 @@ http://localhost:3000
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
-### ❌ MySQL Connection Error
+### MySQL Connection Error
 **Problem:** `Error: connect ECONNREFUSED`
 
 **Solutions:**
@@ -216,7 +216,7 @@ http://localhost:3000
 3. Verify database `crud_db` exists in phpMyAdmin
 4. Port 3306 should not be blocked
 
-### ❌ Backend Port Already in Use
+### Backend Port Already in Use
 **Problem:** `Error: listen EADDRINUSE: address already in use :::4000`
 
 **Solutions:**
@@ -224,14 +224,14 @@ http://localhost:3000
 2. Change port in `backend/.env`: `PORT=5000`
 3. Update `frontend/.env.local`: `NEXT_PUBLIC_API_URL=http://localhost:5000`
 
-### ❌ Frontend Port Already in Use
+### Frontend Port Already in Use
 **Problem:** Port 3000 is already in use
 
 **Solution:**
 - Next.js will automatically suggest port 3001
 - Press `Y` to accept, or change manually
 
-### ❌ CORS Error
+### CORS Error
 **Problem:** Cross-origin request blocked
 
 **Solutions:**
@@ -239,7 +239,7 @@ http://localhost:3000
 2. Check `frontend/.env.local` has correct URL
 3. Restart both servers
 
-### ❌ Database Tables Don't Exist
+### Database Tables Don't Exist
 **Problem:** `Table 'crud_db.users' doesn't exist`
 
 **Solution:**
@@ -248,7 +248,7 @@ http://localhost:3000
 
 ---
 
-## 📊 XAMPP Configuration Summary
+## XAMPP Configuration Summary
 
 | Setting | Value |
 |---------|-------|
@@ -260,7 +260,7 @@ http://localhost:3000
 
 ---
 
-## 🌐 Access URLs
+## Access URLs
 
 | Service | URL |
 |---------|-----|
@@ -270,7 +270,7 @@ http://localhost:3000
 
 ---
 
-## 📝 Environment Files Reference
+## Environment Files Reference
 
 ### `backend/.env`
 ```env
@@ -342,11 +342,3 @@ NEXT_PUBLIC_API_URL=http://localhost:4000
 - Protected API routes
 - User-specific data isolation
 - CORS enabled for frontend-backend communication
-
-## License
-
-MIT
-
-## Contributors
-
-[Add your team member names here]
